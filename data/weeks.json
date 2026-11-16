@@ -389,5 +389,22 @@
     "purchases": 0,
     "cost_per_purchase": 0.0,
     "conversion_rate": 0.0
+  },
+  {
+    "week": "KW46",
+    "iso_year": 2026,
+    "date_start": "2026-11-09",
+    "date_stop": "2026-11-15",
+    "spend": 294.44,
+    "link_clicks": 442,
+    "cpc": 0.666,
+    "ctr": 2.309,
+    "impressions": 19139,
+    "cpm": 15.38,
+    "revenue": 0.0,
+    "roas": 0.0,
+    "purchases": 0,
+    "cost_per_purchase": 0.0,
+    "conversion_rate": 0.0
   }
 ]
