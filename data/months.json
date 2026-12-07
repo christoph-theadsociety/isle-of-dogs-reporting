@@ -83,10 +83,28 @@
     "ctr": 1.863,
     "impressions": 93378,
     "cpm": 18.25,
-    "revenue": 1050.75,
-    "roas": 0.617,
-    "purchases": 2,
-    "cost_per_purchase": 852.17,
-    "conversion_rate": 0.115
+    "revenue": 883.66,
+    "roas": 0.518,
+    "purchases": 1,
+    "cost_per_purchase": 1704.35,
+    "conversion_rate": 0.057
+  },
+  {
+    "month": "2026-11",
+    "year": 2026,
+    "month_num": 11,
+    "date_start": "2026-11-01",
+    "date_stop": "2026-11-30",
+    "spend": 1103.96,
+    "link_clicks": 1318,
+    "cpc": 0.838,
+    "ctr": 2.256,
+    "impressions": 58431,
+    "cpm": 18.89,
+    "revenue": 140.55,
+    "roas": 0.127,
+    "purchases": 1,
+    "cost_per_purchase": 1103.96,
+    "conversion_rate": 0.076
   }
 ]
