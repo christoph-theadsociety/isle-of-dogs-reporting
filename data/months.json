@@ -87,7 +87,13 @@
     "roas": 0.518,
     "purchases": 1,
     "cost_per_purchase": 1704.35,
-    "conversion_rate": 0.057
+    "conversion_rate": 0.057,
+    "add_to_cart": 21,
+    "cost_per_atc": 81.16,
+    "initiate_checkout": 1,
+    "atc_rate": 1.207,
+    "checkout_rate": 4.762,
+    "purchase_rate": 100.0
   },
   {
     "month": "2026-11",
@@ -105,6 +111,12 @@
     "roas": 0.127,
     "purchases": 1,
     "cost_per_purchase": 1103.96,
-    "conversion_rate": 0.076
+    "conversion_rate": 0.076,
+    "add_to_cart": 10,
+    "cost_per_atc": 110.4,
+    "initiate_checkout": 3,
+    "atc_rate": 0.759,
+    "checkout_rate": 30.0,
+    "purchase_rate": 33.333
   }
 ]
