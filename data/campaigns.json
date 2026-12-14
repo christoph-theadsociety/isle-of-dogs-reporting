@@ -17,7 +17,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW24",
@@ -36,7 +42,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 2,
+      "cost_per_atc": 174.29,
+      "initiate_checkout": 1,
+      "atc_rate": 0.546,
+      "checkout_rate": 50.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW25",
@@ -55,7 +67,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW25",
@@ -74,7 +92,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 350.88,
+      "initiate_checkout": 0,
+      "atc_rate": 0.402,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW26",
@@ -93,7 +117,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 145.25,
+      "initiate_checkout": 0,
+      "atc_rate": 0.41,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW26",
@@ -112,7 +142,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW27",
@@ -131,7 +167,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 135.96,
+      "initiate_checkout": 1,
+      "atc_rate": 0.365,
+      "checkout_rate": 100.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW27",
@@ -150,7 +192,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 336.98,
+      "initiate_checkout": 0,
+      "atc_rate": 0.181,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW28",
@@ -169,7 +217,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 138.96,
+      "initiate_checkout": 0,
+      "atc_rate": 0.303,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW28",
@@ -188,7 +242,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 3,
+      "cost_per_atc": 120.2,
+      "initiate_checkout": 1,
+      "atc_rate": 0.511,
+      "checkout_rate": 33.333,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW29",
@@ -207,7 +267,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 2,
+      "cost_per_atc": 131.06,
+      "initiate_checkout": 0,
+      "atc_rate": 0.456,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW29",
@@ -226,7 +292,13 @@
       "roas": 0.016,
       "purchases": 1,
       "cost_per_purchase": 357.42,
-      "conversion_rate": 0.176
+      "conversion_rate": 0.176,
+      "add_to_cart": 1,
+      "cost_per_atc": 357.42,
+      "initiate_checkout": 0,
+      "atc_rate": 0.176,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW30",
@@ -245,7 +317,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW30",
@@ -264,7 +342,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW31",
@@ -283,7 +367,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 140.66,
+      "initiate_checkout": 1,
+      "atc_rate": 0.617,
+      "checkout_rate": 100.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW31",
@@ -302,7 +392,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 341.11,
+      "initiate_checkout": 1,
+      "atc_rate": 0.141,
+      "checkout_rate": 100.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW32",
@@ -321,7 +417,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 137.33,
+      "initiate_checkout": 0,
+      "atc_rate": 0.847,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW32",
@@ -340,7 +442,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 3,
+      "cost_per_atc": 122.06,
+      "initiate_checkout": 0,
+      "atc_rate": 0.334,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW33",
@@ -359,7 +467,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW33",
@@ -378,7 +492,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW34",
@@ -397,7 +517,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW34",
@@ -412,11 +538,17 @@
       "cpm": 13.88,
       "campaign_id": "120247632466120140",
       "campaign_name": "TAS - APSC - Scaling",
-      "revenue": 1236.27,
-      "roas": 3.556,
+      "revenue": 1246.24,
+      "roas": 3.585,
       "purchases": 1,
       "cost_per_purchase": 347.64,
-      "conversion_rate": 0.099
+      "conversion_rate": 0.099,
+      "add_to_cart": 5,
+      "cost_per_atc": 69.53,
+      "initiate_checkout": 1,
+      "atc_rate": 0.496,
+      "checkout_rate": 20.0,
+      "purchase_rate": 100.0
     },
     {
       "week": "KW35",
@@ -435,7 +567,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 3,
+      "cost_per_atc": 48.88,
+      "initiate_checkout": 0,
+      "atc_rate": 1.115,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW35",
@@ -454,7 +592,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW36",
@@ -473,7 +617,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW36",
@@ -492,7 +642,13 @@
       "roas": 1.844,
       "purchases": 1,
       "cost_per_purchase": 376.4,
-      "conversion_rate": 0.3
+      "conversion_rate": 0.3,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW37",
@@ -511,7 +667,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW37",
@@ -530,7 +692,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 4,
+      "cost_per_atc": 89.31,
+      "initiate_checkout": 3,
+      "atc_rate": 1.133,
+      "checkout_rate": 75.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW38",
@@ -549,7 +717,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW38",
@@ -564,11 +738,167 @@
       "cpm": 36.82,
       "campaign_id": "120247632466120140",
       "campaign_name": "TAS - APSC - Scaling",
-      "revenue": 3.78,
-      "roas": 0.011,
+      "revenue": 377.93,
+      "roas": 1.124,
+      "purchases": 1,
+      "cost_per_purchase": 336.16,
+      "conversion_rate": 0.481,
+      "add_to_cart": 9,
+      "cost_per_atc": 37.35,
+      "initiate_checkout": 3,
+      "atc_rate": 4.327,
+      "checkout_rate": 33.333,
+      "purchase_rate": 33.333
+    },
+    {
+      "week": "KW39",
+      "iso_year": 2026,
+      "date_start": "2026-09-21",
+      "date_stop": "2026-09-27",
+      "spend": 138.65,
+      "link_clicks": 132,
+      "cpc": 1.05,
+      "ctr": 3.074,
+      "impressions": 4294,
+      "cpm": 32.29,
+      "campaign_id": "120251685931530140",
+      "campaign_name": "TAS - APSC - Catalog",
+      "revenue": 1264.29,
+      "roas": 9.119,
+      "purchases": 2,
+      "cost_per_purchase": 69.33,
+      "conversion_rate": 1.515,
+      "add_to_cart": 2,
+      "cost_per_atc": 69.33,
+      "initiate_checkout": 1,
+      "atc_rate": 1.515,
+      "checkout_rate": 50.0,
+      "purchase_rate": 200.0
+    },
+    {
+      "week": "KW39",
+      "iso_year": 2026,
+      "date_start": "2026-09-21",
+      "date_stop": "2026-09-27",
+      "spend": 351.48,
+      "link_clicks": 193,
+      "cpc": 1.821,
+      "ctr": 2.251,
+      "impressions": 8573,
+      "cpm": 41.0,
+      "campaign_id": "120247632466120140",
+      "campaign_name": "TAS - APSC - Scaling",
+      "revenue": 0.0,
+      "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
+    },
+    {
+      "week": "KW40",
+      "iso_year": 2026,
+      "date_start": "2026-09-28",
+      "date_stop": "2026-10-04",
+      "spend": 144.95,
+      "link_clicks": 137,
+      "cpc": 1.058,
+      "ctr": 1.662,
+      "impressions": 8241,
+      "cpm": 17.59,
+      "campaign_id": "120251685931530140",
+      "campaign_name": "TAS - APSC - Catalog",
+      "revenue": 167.09,
+      "roas": 1.153,
+      "purchases": 1,
+      "cost_per_purchase": 144.95,
+      "conversion_rate": 0.73,
+      "add_to_cart": 1,
+      "cost_per_atc": 144.95,
+      "initiate_checkout": 1,
+      "atc_rate": 0.73,
+      "checkout_rate": 100.0,
+      "purchase_rate": 100.0
+    },
+    {
+      "week": "KW40",
+      "iso_year": 2026,
+      "date_start": "2026-09-28",
+      "date_stop": "2026-10-04",
+      "spend": 349.93,
+      "link_clicks": 188,
+      "cpc": 1.861,
+      "ctr": 2.25,
+      "impressions": 8355,
+      "cpm": 41.88,
+      "campaign_id": "120247632466120140",
+      "campaign_name": "TAS - APSC - Scaling",
+      "revenue": 0.0,
+      "roas": 0.0,
+      "purchases": 0,
+      "cost_per_purchase": 0.0,
+      "conversion_rate": 0.0,
+      "add_to_cart": 11,
+      "cost_per_atc": 31.81,
+      "initiate_checkout": 1,
+      "atc_rate": 5.851,
+      "checkout_rate": 9.091,
+      "purchase_rate": 0.0
+    },
+    {
+      "week": "KW41",
+      "iso_year": 2026,
+      "date_start": "2026-10-05",
+      "date_stop": "2026-10-11",
+      "spend": 137.5,
+      "link_clicks": 102,
+      "cpc": 1.348,
+      "ctr": 1.249,
+      "impressions": 8164,
+      "cpm": 16.84,
+      "campaign_id": "120251685931530140",
+      "campaign_name": "TAS - APSC - Catalog",
+      "revenue": 883.66,
+      "roas": 6.427,
+      "purchases": 1,
+      "cost_per_purchase": 137.5,
+      "conversion_rate": 0.98,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
+    },
+    {
+      "week": "KW41",
+      "iso_year": 2026,
+      "date_start": "2026-10-05",
+      "date_stop": "2026-10-11",
+      "spend": 347.84,
+      "link_clicks": 396,
+      "cpc": 0.878,
+      "ctr": 2.762,
+      "impressions": 14339,
+      "cpm": 24.26,
+      "campaign_id": "120247632466120140",
+      "campaign_name": "TAS - APSC - Scaling",
+      "revenue": 0.0,
+      "roas": 0.0,
+      "purchases": 0,
+      "cost_per_purchase": 0.0,
+      "conversion_rate": 0.0,
+      "add_to_cart": 3,
+      "cost_per_atc": 115.95,
+      "initiate_checkout": 0,
+      "atc_rate": 0.758,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW42",
@@ -587,7 +917,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 0,
+      "cost_per_atc": 0.0,
+      "initiate_checkout": 0,
+      "atc_rate": 0.0,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW42",
@@ -606,7 +942,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 4,
+      "cost_per_atc": 63.79,
+      "initiate_checkout": 1,
+      "atc_rate": 1.533,
+      "checkout_rate": 25.0,
+      "purchase_rate": 0.0
     },
     {
       "week": "KW43",
@@ -942,8 +1284,8 @@
       "link_clicks": 209,
       "cpc": 1.009,
       "ctr": 2.267,
-      "impressions": 9218,
-      "cpm": 22.88,
+      "impressions": 9220,
+      "cpm": 22.87,
       "campaign_id": "120247632466120140",
       "campaign_name": "TAS - APSC - Scaling",
       "revenue": 0.0,
@@ -963,11 +1305,11 @@
       "iso_year": 2026,
       "date_start": "2026-12-07",
       "date_stop": "2026-12-13",
-      "spend": 364.34,
+      "spend": 364.37,
       "link_clicks": 335,
       "cpc": 1.088,
       "ctr": 2.341,
-      "impressions": 14311,
+      "impressions": 14313,
       "cpm": 25.46,
       "campaign_id": "120255902414500140",
       "campaign_name": "TAS - Testing - ABO",
@@ -977,7 +1319,7 @@
       "cost_per_purchase": 0.0,
       "conversion_rate": 0.0,
       "add_to_cart": 4,
-      "cost_per_atc": 91.08,
+      "cost_per_atc": 91.09,
       "initiate_checkout": 2,
       "atc_rate": 1.194,
       "checkout_rate": 50.0,
@@ -1003,7 +1345,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 1,
+      "cost_per_atc": 232.24,
+      "initiate_checkout": 0,
+      "atc_rate": 0.292,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "month": "2026-06",
@@ -1023,7 +1371,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 4,
+      "cost_per_atc": 362.12,
+      "initiate_checkout": 1,
+      "atc_rate": 0.136,
+      "checkout_rate": 25.0,
+      "purchase_rate": 0.0
     },
     {
       "month": "2026-07",
@@ -1043,7 +1397,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 3,
+      "cost_per_atc": 245.73,
+      "initiate_checkout": 2,
+      "atc_rate": 0.233,
+      "checkout_rate": 66.667,
+      "purchase_rate": 0.0
     },
     {
       "month": "2026-07",
@@ -1063,7 +1423,13 @@
       "roas": 0.004,
       "purchases": 1,
       "cost_per_purchase": 1542.22,
-      "conversion_rate": 0.041
+      "conversion_rate": 0.041,
+      "add_to_cart": 5,
+      "cost_per_atc": 308.44,
+      "initiate_checkout": 2,
+      "atc_rate": 0.204,
+      "checkout_rate": 40.0,
+      "purchase_rate": 50.0
     },
     {
       "month": "2026-08",
@@ -1083,7 +1449,13 @@
       "roas": 0.0,
       "purchases": 0,
       "cost_per_purchase": 0.0,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.0,
+      "add_to_cart": 4,
+      "cost_per_atc": 119.64,
+      "initiate_checkout": 0,
+      "atc_rate": 0.687,
+      "checkout_rate": 0.0,
+      "purchase_rate": 0.0
     },
     {
       "month": "2026-08",
@@ -1099,11 +1471,69 @@
       "cpm": 13.74,
       "campaign_id": "120247632466120140",
       "campaign_name": "TAS - APSC - Scaling",
-      "revenue": 1236.27,
-      "roas": 0.83,
+      "revenue": 1246.24,
+      "roas": 0.836,
       "purchases": 1,
       "cost_per_purchase": 1490.05,
-      "conversion_rate": 0.031
+      "conversion_rate": 0.031,
+      "add_to_cart": 8,
+      "cost_per_atc": 186.26,
+      "initiate_checkout": 1,
+      "atc_rate": 0.244,
+      "checkout_rate": 12.5,
+      "purchase_rate": 100.0
+    },
+    {
+      "month": "2026-09",
+      "year": 2026,
+      "month_num": 9,
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30",
+      "spend": 579.26,
+      "link_clicks": 625,
+      "cpc": 0.927,
+      "ctr": 2.513,
+      "impressions": 24867,
+      "cpm": 23.29,
+      "campaign_id": "120251685931530140",
+      "campaign_name": "TAS - APSC - Catalog",
+      "revenue": 1264.29,
+      "roas": 2.183,
+      "purchases": 2,
+      "cost_per_purchase": 289.63,
+      "conversion_rate": 0.32,
+      "add_to_cart": 2,
+      "cost_per_atc": 289.63,
+      "initiate_checkout": 1,
+      "atc_rate": 0.32,
+      "checkout_rate": 50.0,
+      "purchase_rate": 200.0
+    },
+    {
+      "month": "2026-09",
+      "year": 2026,
+      "month_num": 9,
+      "date_start": "2026-09-01",
+      "date_stop": "2026-09-30",
+      "spend": 1519.18,
+      "link_clicks": 1087,
+      "cpc": 1.398,
+      "ctr": 2.538,
+      "impressions": 42824,
+      "cpm": 35.47,
+      "campaign_id": "120247632466120140",
+      "campaign_name": "TAS - APSC - Scaling",
+      "revenue": 377.93,
+      "roas": 0.249,
+      "purchases": 1,
+      "cost_per_purchase": 1519.18,
+      "conversion_rate": 0.092,
+      "add_to_cart": 17,
+      "cost_per_atc": 89.36,
+      "initiate_checkout": 7,
+      "atc_rate": 1.564,
+      "checkout_rate": 41.176,
+      "purchase_rate": 14.286
     },
     {
       "month": "2026-10",
