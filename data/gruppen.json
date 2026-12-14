@@ -1,0 +1,93 @@
+{
+  "von": "2026-11-16",
+  "bis": "2026-12-13",
+  "gruppen": {
+    "Format": [
+      {
+        "name": "Bild",
+        "spend": 302.65,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 4,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Karussell",
+        "spend": 71.56,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Video",
+        "spend": 49.33,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ],
+    "Machart": [
+      {
+        "name": "USP",
+        "spend": 256.87,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Produkt",
+        "spend": 71.56,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Showcase",
+        "spend": 49.33,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Bold Claim",
+        "spend": 45.78,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ],
+    "Kaufgrund": [
+      {
+        "name": "Zeitloser Klassiker",
+        "spend": 291.91,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Unikat",
+        "spend": 120.89,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ]
+  }
+}
