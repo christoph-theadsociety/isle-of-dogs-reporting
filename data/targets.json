@@ -1,5 +1,7 @@
 {
   "ziel_cac": 525,
   "ziel_roas": 1.0,
-  "kennzahl": "ROAS"
+  "kennzahl": "ROAS",
+  "einheit": "Kauf",
+  "einheit_plural": "Käufe"
 }
